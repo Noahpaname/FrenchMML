@@ -64,6 +64,15 @@
 		    "percent": "100"
       },
       {
+	        "user": "patalacarbo",
+    	    "link": "https://youtu.be/wiJ-g_fzBwc?si=H6U3WiV0r7iiQHMP",
+	        "mins": 6,
+	        "secs": 0,
+    	    "milisecs": "000",
+	        "date": "28/08/2026",
+	        "percent": "100"
+      }
+      {
             "user": "VFDioxy",
             "link": "https://www.youtube.com/watch?v=KXMv8vpwW48",
             "mins": 6,
@@ -80,7 +89,7 @@
             "milisecs": "000",
             "date": "22/09/2026",
 		    "percent": "100"
-      },
+      }
       {
             "user": "Admax78",
             "link": "https://www.youtube.com/watch?v=bklSlSqqvrU",
