@@ -8,5 +8,15 @@
   "percentToQualify": "100",
   "password": "5m 00sec 000ms",
   "date": "24/10/2026",
-  "records": []
+  "records": [
+      {
+	"user": "Aresse",
+	"link": "https://www.youtube.com/watch?v=0VE-lPN9Gbo",
+	"mins": 5,
+	"secs": 0,
+	"milisecs": "000",
+	"date": "24/10/2025",
+	"percent": "100"
+      }
+  ]
 }
